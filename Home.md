@@ -20,6 +20,7 @@
 * https://www.gitbook.com/book/maxfarseer/react-course-ru/details
 
 # OTHER
+* https://githowto.com/ru
 * https://webpack.github.io/
 * https://www.jetbrains.com/
 * https://jsfiddle.net/

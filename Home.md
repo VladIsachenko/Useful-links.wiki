@@ -23,5 +23,6 @@
 * https://webpack.github.io/
 * https://www.jetbrains.com/
 * https://jsfiddle.net/
+* http://ru.stackoverflow.com/
 * https://geekbrains.ru/
 * https://toster.ru/
